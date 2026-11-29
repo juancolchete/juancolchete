@@ -1,9 +1,3 @@
-<p align="center">
-
-<h1 align="center">Juan Colchete</h1>
-
-
-
 <p align="center"> 
 <br/>
 <p align="center"> 
