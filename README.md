@@ -5,7 +5,6 @@
 <b>juancolchete@gmail.com</b><br/>
 </div>
 <p align="center">
-<a href="https://www.linkedin.com/in/juancolchete/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="juan-colchete" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/11447524" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="11447524" height="30" width="40" /></a>
 </p>
 
