@@ -1,7 +1,6 @@
 <p align="center"> 
 <br/>
-<p align="center"> 
-🇧🇷🇺🇸🇪🇸<br />
+<p align="center">
 <b>juancolchete@gmail.com</b><br/>
 </div>
 <p align="center">
