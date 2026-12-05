@@ -1,7 +1,6 @@
 <p align="center"> 
 <br/>
 <p align="center">
-<b>juancolchete@gmail.com</b><br/>
 </div>
 <p align="center">
 <a href="https://stackoverflow.com/users/11447524" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="11447524" height="30" width="40" /></a>
